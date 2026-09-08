@@ -1,1 +1,78 @@
+# 🤖 Chatbot with Rule-Based Responses using Artificial Intelligence
 
+## 📌 Project Overview
+
+This project is a simple **Chatbot with Rule-Based Responses** developed as part of my **CodSoft Artificial Intelligence Internship**.
+
+The chatbot interacts with users through a simple conversation interface and provides predefined responses based on the user's input.
+
+It uses **rule-based logic** to identify keywords or specific questions and then generates an appropriate response.
+
+This project helped me understand the basic concepts of **Artificial Intelligence, Natural Language Processing (NLP), user interaction, and conversational systems**.
+
+---
+
+## 🎯 Objective
+
+The main objective of this project is to create a simple chatbot that can:
+
+- Understand basic user inputs
+- Identify keywords or predefined questions
+- Provide suitable responses
+- Maintain a simple conversation with the user
+- Demonstrate the basic concept of an AI-based conversational system
+
+---
+
+## ✨ Features
+
+- 🤖 Simple chatbot interface
+- 💬 Rule-based responses
+- 🔍 Keyword-based input detection
+- 👋 Greeting responses
+- ❓ Handles common questions
+- 😊 User-friendly interaction
+- ⚡ Fast response system
+- 🔄 Continuous conversation
+- 🚪 Exit command support
+
+---
+
+## 🧠 Artificial Intelligence Used
+
+This chatbot demonstrates a basic **Artificial Intelligence approach using rule-based decision making**.
+
+The chatbot does not use machine learning to generate responses. Instead, it follows predefined rules such as:
+
+**User Input → Keyword Detection → Matching Rule → Chatbot Response**
+
+For example:
+
+- User: `Hello`
+- Bot: `Hello! How can I help you?`
+
+- User: `What is your name?`
+- Bot: `I am a simple AI chatbot.`
+
+- User: `Bye`
+- Bot: `Goodbye! Have a nice day!`
+
+---
+
+## 🛠️ Technologies Used
+
+- **Python**
+- **Artificial Intelligence**
+- **Natural Language Processing (Basic)**
+- **Rule-Based Logic**
+
+---
+
+## 📂 Project Structure
+
+```text
+Chatbot-Rule-Based/
+│
+├── chatbot.py
+├── README.md
+└── requirements.txt
